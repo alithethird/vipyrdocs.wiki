@@ -440,7 +440,7 @@ Raises:
 ```
 
 
-## D060 Attributes raises section
+## D060 Missing attributes section
 A class with attributes should have the attributes section in the docstring.
 
 Example:
@@ -549,7 +549,7 @@ Attrs:
     problem1
 ```
 
-## D065 Duplicate attribute in the section
+## D065 Duplicate attributes in the section
 An attribute should not section should only include the attributes of the class.
 
 Example:
